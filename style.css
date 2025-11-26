@@ -1,0 +1,118 @@
+:root{
+  --bg:#f2f2f2;
+  --card:#ffffff;
+  --shadow: 0 9px 32px rgba(0,0,0,0.12);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  background:var(--bg);
+  font-family:Inter, Arial, sans-serif;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  align-items:center;
+  padding:34px;
+  overflow:auto;
+}
+
+h1{margin:6px 0 8px;font-size:40px}
+.section{
+  width:320px;
+  background:var(--card);
+  border-radius:12px;
+  padding:6px;
+  box-shadow:var(--shadow);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:6px;
+}
+
+.controls{
+  width:100%;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.btn{
+  padding:6px 10px;
+  border-radius:8px;
+  border:none;
+  background:var(--card);
+  box-shadow:0 2px 6px rgba(0,0,0,0.08);
+  cursor:pointer;
+  font-size:16px;
+}
+
+.controls img{
+  flex:1;
+  width:170px;
+  height:170px;
+  object-fit:contain;
+  background:var(--card);
+  border-radius:10px;
+  box-shadow:var(--shadow);
+  display:block;
+  margin-left:auto; 
+}
+
+#preview {
+  position: fixed;
+  right: 20px;
+  top: 50%; 
+  transform: translateY(-50%);  
+  width: 200px;
+  padding: 12px;
+  background: #ffffffcc;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  pointer-events: none;
+}
+
+#preview img {
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+}
+
+#preview-acessorios {
+  position: fixed;
+  right: 240px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 180px;
+  padding: 10px;
+  background: #ffffffcc;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+
+#preview-acessorios img {
+  width: 130px;
+  height: auto;
+  object-fit: contain;
+}
+
+#pikmin {
+  position: fixed;
+  left: 1px;
+  bottom: 20px;    
+  width: 420px;   
+  height: auto;
+  pointer-events: none;
+}
